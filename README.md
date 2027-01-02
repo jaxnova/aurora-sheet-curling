@@ -5,8 +5,11 @@
 [![reward](https://make.fun/badge/best-curling-game-20261228-2125/jaxnova/aurora-sheet-curling/reward.svg)](https://make.fun/bounty/best-curling-game-20261228-2125?utm_source=github&utm_medium=readme&utm_campaign=best-curling-game-20261228-2125)
 
 Aurora Sheet Curling is an original, complete curling game that plays offline
-in a desktop browser from static files, with sweeping, curl, take-outs, an AI
-skip and a full scoreboard.
+in a desktop browser from static files — a broadcast-style match under the
+aurora: glossy granite stones, a deliverer in the hack, two sweepers working
+the brush trail, a house-cam inset, shot-stone tracking, slow-motion
+finishes, delivery replays, shot grading with streaks, crowd cheers and an
+AI skip that calls the game.
 
 ## Run it
 
@@ -39,7 +42,15 @@ Or serve `game/` with any static file server and open `game/index.html`.
 - **Hold SPACE or mouse while it slides: sweep!** Sweeping carries the stone
   farther and straightens the curl; hold **← / →** while sweeping to bend
   the line. The brush trail shows where the sweepers worked.
+- **V** replay the last delivery · **D** AI difficulty (club / pro / champion)
 - **T** mode (vs AI / 2P) · **R** restart · **M** mute · **H** help
+
+While you aim, the dotted line predicts the delivery — ghost stone where it
+would rest, a red burst where it would make contact — the house cam shows
+who holds shot, and the skip calls the tactic. Counting stones wear gold
+rings and the shot stone wears the crown. The finish slows down inside the
+house so you can watch the last curl; big hits shake the sheet, great shots
+build a streak, and every end ends in confetti.
 
 Stones slide, curl late as they slow, collide with take-out physics, and can
 be removed past the back line or for a hog-line violation. Only the team with

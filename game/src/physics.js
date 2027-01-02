@@ -1,8 +1,9 @@
 // Stone physics: ice friction, handle curl, sweeping, collisions, scoring.
 import { CURL_ACCEL, FRICTION, HOUSE, LINES, RESTITUTION, SHEET, STONE_R } from './config.js';
 
+let stoneSeed = 0;
 export function makeStone(team, x, y) {
-  return { team, x, y, vx: 0, vy: 0, spin: 0, angle: Math.random() * 6.28, trail: [], contact: false, delivered: false };
+  return { team, x, y, vx: 0, vy: 0, spin: 0, angle: Math.random() * 6.28, trail: [], contact: false, delivered: false, seed: ++stoneSeed };
 }
 export const speedOf = (s) => Math.hypot(s.vx, s.vy);
 export const isMoving = (s) => speedOf(s) > 0.5;
